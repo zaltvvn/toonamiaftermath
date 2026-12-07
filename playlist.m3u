@@ -1,17 +1,17 @@
 #EXTM3U x-tvg-url="schedule.xml"
 #EXTINF:-1 tvg-id="toonamiaftermath-east" tvg-name="Toonami Aftermath East" group-title="Toonami Aftermath", Toonami Aftermath East
-https://n6.toonamiaftermath.com:443/livehttporigin/est/y16wGD-6I6bjH-playlist.m3u8
+https://n7.toonamiaftermath.com:443/livehttporigin/est/NJ9DtH-xAz8Lq-playlist.m3u8
 #EXTINF:-1 tvg-id="toonamiaftermath-west" tvg-name="Toonami Aftermath West" group-title="Toonami Aftermath", Toonami Aftermath West
-https://n6.toonamiaftermath.com:443/livehttporigin/est/y16wGD-nGQc1M-playlist.m3u8?streamDelay=180
+https://n7.toonamiaftermath.com:443/livehttporigin/est/NJ9DtH-5EqITT-playlist.m3u8?streamDelay=180
 #EXTINF:-1 tvg-id="snickelodeon-east" tvg-name="Snickelodeon East" group-title="Toonami Aftermath", Snickelodeon East
 http://api.toonamiaftermath.com:3000/snickelodeon-east/playlist.m3u8
 #EXTINF:-1 tvg-id="snickelodeon-west" tvg-name="Snickelodeon West" group-title="Toonami Aftermath", Snickelodeon West
 http://api.toonamiaftermath.com:3000/snickelodeon-west/playlist.m3u8
 #EXTINF:-1 tvg-id="mtv97" tvg-name="MTV97" group-title="Toonami Aftermath", MTV97
-https://n6.toonamiaftermath.com:443/livehttporigin/mtv97/y16wGD-rhBfhM-playlist.m3u8
+https://n7.toonamiaftermath.com:443/livehttporigin/mtv97/NJ9DtH-IwWZ7t-playlist.m3u8
 #EXTINF:-1 tvg-id="movies" tvg-name="Movies" group-title="Toonami Aftermath", Movies
-https://n6.toonamiaftermath.com:443/livehttporigin/movies/y16wGD-0m2X9T-playlist.m3u8
+https://n7.toonamiaftermath.com:443/livehttporigin/movies/NJ9DtH-RUg9H5-playlist.m3u8
 #EXTINF:-1 tvg-id="radio" tvg-name="Toonami Aftermath Radio" group-title="Toonami Aftermath", Toonami Aftermath Radio
-https://n6.toonamiaftermath.com:443/livehttporigin/radio/y16wGD-Dqm1z8-playlist.m3u8
+https://n7.toonamiaftermath.com:443/livehttporigin/radio/NJ9DtH-7zSx6f-playlist.m3u8
 #EXTINF:-1 tvg-id="live-code" tvg-name="Live Code" group-title="Toonami Aftermath", Live Code
 http://api.toonamiaftermath.com:3000/live-code/playlist.m3u8
