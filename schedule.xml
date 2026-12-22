@@ -3,101 +3,6 @@
   <channel id="toonamiaftermath-east">
     <display-name lang="en">Toonami Aftermath East</display-name>
   </channel>
-  <programme channel="toonamiaftermath-east" start="20261222020000 +0000" stop="20261222020130 +0000">
-    <title lang="en">Toonami</title>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222020130 +0000" stop="20261222022553 +0000">
-    <title lang="en">Dragonball</title>
-    <desc lang="en">Tập 107</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222022553 +0000" stop="20261222024942 +0000">
-    <title lang="en">Sailor Moon</title>
-    <desc lang="en">Tập 33</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222024942 +0000" stop="20261222031300 +0000">
-    <title lang="en">DBZ</title>
-    <desc lang="en">Tập 268</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222031300 +0000" stop="20261222033623 +0000">
-    <title lang="en">DBZ</title>
-    <desc lang="en">Tập 269</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222033623 +0000" stop="20261222040000 +0000">
-    <title lang="en">Gundam Wing</title>
-    <desc lang="en">Tập 34</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222040000 +0000" stop="20261222040100 +0000">
-    <title lang="en">Ghost Planet</title>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222040100 +0000" stop="20261222041440 +0000">
-    <title lang="en">Space Ghost C2C</title>
-    <desc lang="en">Tập 55</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222041440 +0000" stop="20261222043804 +0000">
-    <title lang="en">Home Movies</title>
-    <desc lang="en">Tập 11</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222043804 +0000" stop="20261222050000 +0000">
-    <title lang="en">Dr Katz</title>
-    <desc lang="en">Tập 32</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222050000 +0000" stop="20261222050130 +0000">
-    <title lang="en">Midnight Run</title>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222050130 +0000" stop="20261222052618 +0000">
-    <title lang="en">Trigun</title>
-    <desc lang="en">Tập 9</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222052618 +0000" stop="20261222055114 +0000">
-    <title lang="en">Yu Yu Hakusho</title>
-    <desc lang="en">Tập 17</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222055114 +0000" stop="20261222061300 +0000">
-    <title lang="en">Rurouni Kenshin</title>
-    <desc lang="en">Tập 13</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222061300 +0000" stop="20261222063650 +0000">
-    <title lang="en">Lupin III</title>
-    <desc lang="en">Tập 63</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222063650 +0000" stop="20261222070000 +0000">
-    <title lang="en">Ranma</title>
-    <desc lang="en">Tập 64</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222070000 +0000" stop="20261222070000 +0000">
-    <title lang="en">All Kids Outta The Pool</title>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222070000 +0000" stop="20261222072653 +0000">
-    <title lang="en">Escaflowne</title>
-    <desc lang="en">Tập 3</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222072653 +0000" stop="20261222074156 +0000">
-    <title lang="en">Sealab 2021</title>
-    <desc lang="en">Tập 9</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222074156 +0000" stop="20261222081005 +0000">
-    <title lang="en">Paranoia Agent</title>
-    <desc lang="en">Tập 2</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222081005 +0000" stop="20261222083734 +0000">
-    <title lang="en">Sgt. Frog</title>
-    <desc lang="en">Tập 3</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222083734 +0000" stop="20261222090000 +0000">
-    <title lang="en">Slayers</title>
-    <desc lang="en">Tập 17</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222090000 +0000" stop="20261222090000 +0000">
-    <title lang="en">Classic Toon</title>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222090000 +0000" stop="20261222092935 +0000">
-    <title lang="en">Pokemon</title>
-    <desc lang="en">Tập 75</desc>
-  </programme>
-  <programme channel="toonamiaftermath-east" start="20261222092935 +0000" stop="20261222100000 +0000">
-    <title lang="en">Teen Titans</title>
-    <desc lang="en">Tập 39</desc>
-  </programme>
   <programme channel="toonamiaftermath-east" start="20261222100000 +0000" stop="20261222100130 +0000">
     <title lang="en">Toonami</title>
   </programme>
@@ -186,108 +91,101 @@
   <programme channel="toonamiaftermath-east" start="20261222170000 +0000" stop="20261222170030 +0000">
     <title lang="en">Marvel vs Capcom</title>
   </programme>
-  <programme channel="toonamiaftermath-east" start="20261222170030 +0000" stop="20261222173030 +0000">
+  <programme channel="toonamiaftermath-east" start="20261222170030 +0000" stop="20261222172228 +0000">
     <title lang="en">X-Men</title>
     <desc lang="en">Tập 27</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222172228 +0000" stop="20261222174719 +0000">
+    <title lang="en">Mega Man</title>
+    <desc lang="en">Tập 24</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222174719 +0000" stop="20261222180916 +0000">
+    <title lang="en">Men in Black</title>
+    <desc lang="en">Tập 42</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222180916 +0000" stop="20261222183339 +0000">
+    <title lang="en">Street Fighter II V</title>
+    <desc lang="en">Tập 26</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222183339 +0000" stop="20261222185400 +0000">
+    <title lang="en">Spider-Man</title>
+    <desc lang="en">Tập 47</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222185400 +0000" stop="20261222185530 +0000">
+    <title lang="en">Toonami O.G.</title>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222185530 +0000" stop="20261222191916 +0000">
+    <title lang="en">Silverhawks</title>
+    <desc lang="en">Tập 14</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222191916 +0000" stop="20261222194351 +0000">
+    <title lang="en">Ronin Warriors</title>
+    <desc lang="en">Tập 22</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222194351 +0000" stop="20261222200910 +0000">
+    <title lang="en">Zeta Gundam</title>
+    <desc lang="en">Tập 48</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222200910 +0000" stop="20261222203357 +0000">
+    <title lang="en">Voltron</title>
+    <desc lang="en">Tập 24</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222203357 +0000" stop="20261222210000 +0000">
+    <title lang="en">Beast Wars</title>
+    <desc lang="en">Tập 38</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222210000 +0000" stop="20261222210000 +0000">
+    <title lang="en">Classic Toon</title>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222210000 +0000" stop="20261222212933 +0000">
+    <title lang="en">Pokemon</title>
+    <desc lang="en">Tập 76</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222212933 +0000" stop="20261222220000 +0000">
+    <title lang="en">Batman</title>
+    <desc lang="en">Tập 61</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222220000 +0000" stop="20261222220130 +0000">
+    <title lang="en">Toonami</title>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222220130 +0000" stop="20261222222546 +0000">
+    <title lang="en">Dragonball</title>
+    <desc lang="en">Tập 108</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222222546 +0000" stop="20261222224926 +0000">
+    <title lang="en">Sailor Moon</title>
+    <desc lang="en">Tập 34</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222224926 +0000" stop="20261222231231 +0000">
+    <title lang="en">DBZ</title>
+    <desc lang="en">Tập 270</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222231231 +0000" stop="20261222233559 +0000">
+    <title lang="en">DBZ</title>
+    <desc lang="en">Tập 271</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261222233559 +0000" stop="20261223000000 +0000">
+    <title lang="en">G Gundam</title>
+    <desc lang="en">Tập 41</desc>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261223000000 +0000" stop="20261223000100 +0000">
+    <title lang="en">Christmas Special Feature</title>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261223000100 +0000" stop="20261223002355 +0000">
+    <title lang="en">Tis The Season To Be Smurfy</title>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261223002355 +0000" stop="20261223004722 +0000">
+    <title lang="en">Yogi Bears All-Star Comedy Christmas Caper</title>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261223004722 +0000" stop="20261223004722 +0000">
+    <title lang="en">Cartoon Cartoon Christmas</title>
+  </programme>
+  <programme channel="toonamiaftermath-east" start="20261223004722 +0000" stop="20261223011722 +0000">
+    <title lang="en">Dexter vs Santa Claus</title>
   </programme>
   <channel id="toonamiaftermath-west">
     <display-name lang="en">Toonami Aftermath West</display-name>
   </channel>
-  <programme channel="toonamiaftermath-west" start="20261222050000 +0000" stop="20261222050130 +0000">
-    <title lang="en">Toonami</title>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222050130 +0000" stop="20261222052553 +0000">
-    <title lang="en">Dragonball</title>
-    <desc lang="en">Tập 107</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222052553 +0000" stop="20261222054942 +0000">
-    <title lang="en">Sailor Moon</title>
-    <desc lang="en">Tập 33</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222054942 +0000" stop="20261222061300 +0000">
-    <title lang="en">DBZ</title>
-    <desc lang="en">Tập 268</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222061300 +0000" stop="20261222063623 +0000">
-    <title lang="en">DBZ</title>
-    <desc lang="en">Tập 269</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222063623 +0000" stop="20261222070000 +0000">
-    <title lang="en">Gundam Wing</title>
-    <desc lang="en">Tập 34</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222070000 +0000" stop="20261222070100 +0000">
-    <title lang="en">Ghost Planet</title>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222070100 +0000" stop="20261222071440 +0000">
-    <title lang="en">Space Ghost C2C</title>
-    <desc lang="en">Tập 55</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222071440 +0000" stop="20261222073804 +0000">
-    <title lang="en">Home Movies</title>
-    <desc lang="en">Tập 11</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222073804 +0000" stop="20261222080000 +0000">
-    <title lang="en">Dr Katz</title>
-    <desc lang="en">Tập 32</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222080000 +0000" stop="20261222080130 +0000">
-    <title lang="en">Midnight Run</title>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222080130 +0000" stop="20261222082618 +0000">
-    <title lang="en">Trigun</title>
-    <desc lang="en">Tập 9</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222082618 +0000" stop="20261222085114 +0000">
-    <title lang="en">Yu Yu Hakusho</title>
-    <desc lang="en">Tập 17</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222085114 +0000" stop="20261222091300 +0000">
-    <title lang="en">Rurouni Kenshin</title>
-    <desc lang="en">Tập 13</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222091300 +0000" stop="20261222093650 +0000">
-    <title lang="en">Lupin III</title>
-    <desc lang="en">Tập 63</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222093650 +0000" stop="20261222100000 +0000">
-    <title lang="en">Ranma</title>
-    <desc lang="en">Tập 64</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222100000 +0000" stop="20261222100000 +0000">
-    <title lang="en">All Kids Outta The Pool</title>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222100000 +0000" stop="20261222102653 +0000">
-    <title lang="en">Escaflowne</title>
-    <desc lang="en">Tập 3</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222102653 +0000" stop="20261222104156 +0000">
-    <title lang="en">Sealab 2021</title>
-    <desc lang="en">Tập 9</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222104156 +0000" stop="20261222111005 +0000">
-    <title lang="en">Paranoia Agent</title>
-    <desc lang="en">Tập 2</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222111005 +0000" stop="20261222113734 +0000">
-    <title lang="en">Sgt. Frog</title>
-    <desc lang="en">Tập 3</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222113734 +0000" stop="20261222120000 +0000">
-    <title lang="en">Slayers</title>
-    <desc lang="en">Tập 17</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222120000 +0000" stop="20261222120000 +0000">
-    <title lang="en">Classic Toon</title>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222120000 +0000" stop="20261222122935 +0000">
-    <title lang="en">Pokemon</title>
-    <desc lang="en">Tập 75</desc>
-  </programme>
-  <programme channel="toonamiaftermath-west" start="20261222122935 +0000" stop="20261222130000 +0000">
-    <title lang="en">Teen Titans</title>
-    <desc lang="en">Tập 39</desc>
-  </programme>
   <programme channel="toonamiaftermath-west" start="20261222130000 +0000" stop="20261222130130 +0000">
     <title lang="en">Toonami</title>
   </programme>
@@ -376,101 +274,101 @@
   <programme channel="toonamiaftermath-west" start="20261222200000 +0000" stop="20261222200030 +0000">
     <title lang="en">Marvel vs Capcom</title>
   </programme>
-  <programme channel="toonamiaftermath-west" start="20261222200030 +0000" stop="20261222203030 +0000">
+  <programme channel="toonamiaftermath-west" start="20261222200030 +0000" stop="20261222202228 +0000">
     <title lang="en">X-Men</title>
     <desc lang="en">Tập 27</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222202228 +0000" stop="20261222204719 +0000">
+    <title lang="en">Mega Man</title>
+    <desc lang="en">Tập 24</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222204719 +0000" stop="20261222210916 +0000">
+    <title lang="en">Men in Black</title>
+    <desc lang="en">Tập 42</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222210916 +0000" stop="20261222213339 +0000">
+    <title lang="en">Street Fighter II V</title>
+    <desc lang="en">Tập 26</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222213339 +0000" stop="20261222215400 +0000">
+    <title lang="en">Spider-Man</title>
+    <desc lang="en">Tập 47</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222215400 +0000" stop="20261222215530 +0000">
+    <title lang="en">Toonami O.G.</title>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222215530 +0000" stop="20261222221916 +0000">
+    <title lang="en">Silverhawks</title>
+    <desc lang="en">Tập 14</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222221916 +0000" stop="20261222224351 +0000">
+    <title lang="en">Ronin Warriors</title>
+    <desc lang="en">Tập 22</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222224351 +0000" stop="20261222230910 +0000">
+    <title lang="en">Zeta Gundam</title>
+    <desc lang="en">Tập 48</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222230910 +0000" stop="20261222233357 +0000">
+    <title lang="en">Voltron</title>
+    <desc lang="en">Tập 24</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261222233357 +0000" stop="20261223000000 +0000">
+    <title lang="en">Beast Wars</title>
+    <desc lang="en">Tập 38</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223000000 +0000" stop="20261223000000 +0000">
+    <title lang="en">Classic Toon</title>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223000000 +0000" stop="20261223002933 +0000">
+    <title lang="en">Pokemon</title>
+    <desc lang="en">Tập 76</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223002933 +0000" stop="20261223010000 +0000">
+    <title lang="en">Batman</title>
+    <desc lang="en">Tập 61</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223010000 +0000" stop="20261223010130 +0000">
+    <title lang="en">Toonami</title>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223010130 +0000" stop="20261223012546 +0000">
+    <title lang="en">Dragonball</title>
+    <desc lang="en">Tập 108</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223012546 +0000" stop="20261223014926 +0000">
+    <title lang="en">Sailor Moon</title>
+    <desc lang="en">Tập 34</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223014926 +0000" stop="20261223021231 +0000">
+    <title lang="en">DBZ</title>
+    <desc lang="en">Tập 270</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223021231 +0000" stop="20261223023559 +0000">
+    <title lang="en">DBZ</title>
+    <desc lang="en">Tập 271</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223023559 +0000" stop="20261223030000 +0000">
+    <title lang="en">G Gundam</title>
+    <desc lang="en">Tập 41</desc>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223030000 +0000" stop="20261223030100 +0000">
+    <title lang="en">Christmas Special Feature</title>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223030100 +0000" stop="20261223032355 +0000">
+    <title lang="en">Tis The Season To Be Smurfy</title>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223032355 +0000" stop="20261223034722 +0000">
+    <title lang="en">Yogi Bears All-Star Comedy Christmas Caper</title>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223034722 +0000" stop="20261223034722 +0000">
+    <title lang="en">Cartoon Cartoon Christmas</title>
+  </programme>
+  <programme channel="toonamiaftermath-west" start="20261223034722 +0000" stop="20261223041722 +0000">
+    <title lang="en">Dexter vs Santa Claus</title>
   </programme>
   <channel id="snickelodeon-east">
     <display-name lang="en">Snickelodeon East</display-name>
   </channel>
-  <programme channel="snickelodeon-east" start="20261222015715 +0000" stop="20261222022713 +0000">
-    <title lang="en">Ren and Stimpy</title>
-    <desc lang="en">Tập 47</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222022713 +0000" stop="20261222030000 +0000">
-    <title lang="en">Are You Afraid Of The Dark</title>
-    <desc lang="en">Tập 56</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222030000 +0000" stop="20261222030000 +0000">
-    <title lang="en">Bullwinkle's Moose-O-Rama</title>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222030000 +0000" stop="20261222033000 +0000">
-    <title lang="en">Rocky and Bullwinkle</title>
-    <desc lang="en">Tập 36</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222033000 +0000" stop="20261222033000 +0000">
-    <title lang="en">Nick at Nite 1</title>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222033000 +0000" stop="20261222040000 +0000">
-    <title lang="en">Bewitched</title>
-    <desc lang="en">Tập 59</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222040000 +0000" stop="20261222040000 +0000">
-    <title lang="en">Nick at Nite 2</title>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222040000 +0000" stop="20261222042959 +0000">
-    <title lang="en">My Three Sons</title>
-    <desc lang="en">Tập 29</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222042959 +0000" stop="20261222050000 +0000">
-    <title lang="en">Mister Ed</title>
-    <desc lang="en">Tập 41</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222050000 +0000" stop="20261222050000 +0000">
-    <title lang="en">Nick at Nite 3</title>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222050000 +0000" stop="20261222052927 +0000">
-    <title lang="en">Alfred Hitchcock Presents</title>
-    <desc lang="en">Tập 159</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222052927 +0000" stop="20261222060000 +0000">
-    <title lang="en">The Adventures of Superman</title>
-    <desc lang="en">Tập 87</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222060000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Nick at Nite 4</title>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222060000 +0000" stop="20261222062940 +0000">
-    <title lang="en">The Lucy Show</title>
-    <desc lang="en">Tập 139</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222062940 +0000" stop="20261222070000 +0000">
-    <title lang="en">Green Acres</title>
-    <desc lang="en">Tập 35</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222070000 +0000" stop="20261222070000 +0000">
-    <title lang="en">Nick at Nite 5</title>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222070000 +0000" stop="20261222072940 +0000">
-    <title lang="en">The Patty Duke Show</title>
-    <desc lang="en">Tập 87</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222072940 +0000" stop="20261222080000 +0000">
-    <title lang="en">The Many Loves of Dobie Gillis</title>
-    <desc lang="en">Tập 55</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222080000 +0000" stop="20261222080000 +0000">
-    <title lang="en">Nick at Nite 2</title>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222080000 +0000" stop="20261222082959 +0000">
-    <title lang="en">My Three Sons</title>
-    <desc lang="en">Tập 29</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222082959 +0000" stop="20261222090000 +0000">
-    <title lang="en">Mister Ed</title>
-    <desc lang="en">Tập 41</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222090000 +0000" stop="20261222090000 +0000">
-    <title lang="en">Nick at Nite 3</title>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222090000 +0000" stop="20261222092927 +0000">
-    <title lang="en">Alfred Hitchcock Presents</title>
-    <desc lang="en">Tập 159</desc>
-  </programme>
-  <programme channel="snickelodeon-east" start="20261222092927 +0000" stop="20261222100000 +0000">
-    <title lang="en">The Adventures of Superman</title>
-    <desc lang="en">Tập 87</desc>
-  </programme>
   <programme channel="snickelodeon-east" start="20261222100000 +0000" stop="20261222100000 +0000">
     <title lang="en">Nick at Nite 4</title>
   </programme>
@@ -564,101 +462,106 @@
     <title lang="en">Gumby</title>
     <desc lang="en">Tập 16</desc>
   </programme>
-  <programme channel="snickelodeon-east" start="20261222190856 +0000" stop="20261222193856 +0000">
+  <programme channel="snickelodeon-east" start="20261222190856 +0000" stop="20261222193858 +0000">
     <title lang="en">Alvin and the Chipmunks</title>
     <desc lang="en">Tập 8</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222193858 +0000" stop="20261222200453 +0000">
+    <title lang="en">Inspector Gadget</title>
+    <desc lang="en">Tập 12</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222200453 +0000" stop="20261222203337 +0000">
+    <title lang="en">Tintin</title>
+    <desc lang="en">Tập 25</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222203337 +0000" stop="20261222210000 +0000">
+    <title lang="en">BeetleJuice</title>
+    <desc lang="en">Tập 86</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222210000 +0000" stop="20261222210000 +0000">
+    <title lang="en">Nickelodeon 4</title>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222210000 +0000" stop="20261222212951 +0000">
+    <title lang="en">You're On!</title>
+    <desc lang="en">Tập 21</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222212951 +0000" stop="20261222220000 +0000">
+    <title lang="en">Nickelodeon Guts</title>
+    <desc lang="en">Tập 108</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222220000 +0000" stop="20261222220000 +0000">
+    <title lang="en">Nickelodeon 5</title>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222220000 +0000" stop="20261222222949 +0000">
+    <title lang="en">Aaahh!!! Real Monsters</title>
+    <desc lang="en">Tập 16</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222222949 +0000" stop="20261222230000 +0000">
+    <title lang="en">Hey Arnold!</title>
+    <desc lang="en">Tập 68</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222230000 +0000" stop="20261222230000 +0000">
+    <title lang="en">Nickelodeon 6</title>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222230000 +0000" stop="20261222233010 +0000">
+    <title lang="en">Salute Your Shorts</title>
+    <desc lang="en">Tập 16</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261222233010 +0000" stop="20261223000020 +0000">
+    <title lang="en">Hey Dude!</title>
+    <desc lang="en">Tập 41</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223000020 +0000" stop="20261223003000 +0000">
+    <title lang="en">Doug</title>
+    <desc lang="en">Tập 12</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223003000 +0000" stop="20261223010000 +0000">
+    <title lang="en">Rugrats</title>
+    <desc lang="en">Tập 51</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223010000 +0000" stop="20261223010000 +0000">
+    <title lang="en">Snick</title>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223010000 +0000" stop="20261223013109 +0000">
+    <title lang="en">Secret World Of Alex Mack</title>
+    <desc lang="en">Tập 25</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223013109 +0000" stop="20261223015818 +0000">
+    <title lang="en">All That</title>
+    <desc lang="en">Tập 22</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223015818 +0000" stop="20261223023048 +0000">
+    <title lang="en">Kenan &amp; Kel</title>
+    <desc lang="en">Tập 61</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223023048 +0000" stop="20261223030000 +0000">
+    <title lang="en">Are You Afraid Of The Dark</title>
+    <desc lang="en">Tập 57</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223030000 +0000" stop="20261223030000 +0000">
+    <title lang="en">Bullwinkle's Moose-O-Rama</title>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223030000 +0000" stop="20261223033000 +0000">
+    <title lang="en">Rocky and Bullwinkle</title>
+    <desc lang="en">Tập 37</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223033000 +0000" stop="20261223033000 +0000">
+    <title lang="en">Nick at Nite 1</title>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223033000 +0000" stop="20261223040000 +0000">
+    <title lang="en">I Dream Of Jeannie</title>
+    <desc lang="en">Tập 126</desc>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223040000 +0000" stop="20261223040000 +0000">
+    <title lang="en">Nick at Nite 2</title>
+  </programme>
+  <programme channel="snickelodeon-east" start="20261223040000 +0000" stop="20261223043000 +0000">
+    <title lang="en">Get Smart</title>
+    <desc lang="en">Tập 127</desc>
   </programme>
   <channel id="snickelodeon-west">
     <display-name lang="en">Snickelodeon West</display-name>
   </channel>
-  <programme channel="snickelodeon-west" start="20261222045715 +0000" stop="20261222052713 +0000">
-    <title lang="en">Ren and Stimpy</title>
-    <desc lang="en">Tập 47</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222052713 +0000" stop="20261222060000 +0000">
-    <title lang="en">Are You Afraid Of The Dark</title>
-    <desc lang="en">Tập 56</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222060000 +0000" stop="20261222060000 +0000">
-    <title lang="en">Bullwinkle's Moose-O-Rama</title>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222060000 +0000" stop="20261222063000 +0000">
-    <title lang="en">Rocky and Bullwinkle</title>
-    <desc lang="en">Tập 36</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222063000 +0000" stop="20261222063000 +0000">
-    <title lang="en">Nick at Nite 1</title>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222063000 +0000" stop="20261222070000 +0000">
-    <title lang="en">Bewitched</title>
-    <desc lang="en">Tập 59</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222070000 +0000" stop="20261222070000 +0000">
-    <title lang="en">Nick at Nite 2</title>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222070000 +0000" stop="20261222072959 +0000">
-    <title lang="en">My Three Sons</title>
-    <desc lang="en">Tập 29</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222072959 +0000" stop="20261222080000 +0000">
-    <title lang="en">Mister Ed</title>
-    <desc lang="en">Tập 41</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222080000 +0000" stop="20261222080000 +0000">
-    <title lang="en">Nick at Nite 3</title>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222080000 +0000" stop="20261222082927 +0000">
-    <title lang="en">Alfred Hitchcock Presents</title>
-    <desc lang="en">Tập 159</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222082927 +0000" stop="20261222090000 +0000">
-    <title lang="en">The Adventures of Superman</title>
-    <desc lang="en">Tập 87</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222090000 +0000" stop="20261222090000 +0000">
-    <title lang="en">Nick at Nite 4</title>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222090000 +0000" stop="20261222092940 +0000">
-    <title lang="en">The Lucy Show</title>
-    <desc lang="en">Tập 139</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222092940 +0000" stop="20261222100000 +0000">
-    <title lang="en">Green Acres</title>
-    <desc lang="en">Tập 35</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222100000 +0000" stop="20261222100000 +0000">
-    <title lang="en">Nick at Nite 5</title>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222100000 +0000" stop="20261222102940 +0000">
-    <title lang="en">The Patty Duke Show</title>
-    <desc lang="en">Tập 87</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222102940 +0000" stop="20261222110000 +0000">
-    <title lang="en">The Many Loves of Dobie Gillis</title>
-    <desc lang="en">Tập 55</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222110000 +0000" stop="20261222110000 +0000">
-    <title lang="en">Nick at Nite 2</title>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222110000 +0000" stop="20261222112959 +0000">
-    <title lang="en">My Three Sons</title>
-    <desc lang="en">Tập 29</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222112959 +0000" stop="20261222120000 +0000">
-    <title lang="en">Mister Ed</title>
-    <desc lang="en">Tập 41</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222120000 +0000" stop="20261222120000 +0000">
-    <title lang="en">Nick at Nite 3</title>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222120000 +0000" stop="20261222122927 +0000">
-    <title lang="en">Alfred Hitchcock Presents</title>
-    <desc lang="en">Tập 159</desc>
-  </programme>
-  <programme channel="snickelodeon-west" start="20261222122927 +0000" stop="20261222130000 +0000">
-    <title lang="en">The Adventures of Superman</title>
-    <desc lang="en">Tập 87</desc>
-  </programme>
   <programme channel="snickelodeon-west" start="20261222130000 +0000" stop="20261222130000 +0000">
     <title lang="en">Nick at Nite 4</title>
   </programme>
@@ -752,32 +655,125 @@
     <title lang="en">Gumby</title>
     <desc lang="en">Tập 16</desc>
   </programme>
-  <programme channel="snickelodeon-west" start="20261222220856 +0000" stop="20261222223856 +0000">
+  <programme channel="snickelodeon-west" start="20261222220856 +0000" stop="20261222223858 +0000">
     <title lang="en">Alvin and the Chipmunks</title>
     <desc lang="en">Tập 8</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261222223858 +0000" stop="20261222230453 +0000">
+    <title lang="en">Inspector Gadget</title>
+    <desc lang="en">Tập 12</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261222230453 +0000" stop="20261222233337 +0000">
+    <title lang="en">Tintin</title>
+    <desc lang="en">Tập 25</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261222233337 +0000" stop="20261223000000 +0000">
+    <title lang="en">BeetleJuice</title>
+    <desc lang="en">Tập 86</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223000000 +0000" stop="20261223000000 +0000">
+    <title lang="en">Nickelodeon 4</title>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223000000 +0000" stop="20261223002951 +0000">
+    <title lang="en">You're On!</title>
+    <desc lang="en">Tập 21</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223002951 +0000" stop="20261223010000 +0000">
+    <title lang="en">Nickelodeon Guts</title>
+    <desc lang="en">Tập 108</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223010000 +0000" stop="20261223010000 +0000">
+    <title lang="en">Nickelodeon 5</title>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223010000 +0000" stop="20261223012949 +0000">
+    <title lang="en">Aaahh!!! Real Monsters</title>
+    <desc lang="en">Tập 16</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223012949 +0000" stop="20261223020000 +0000">
+    <title lang="en">Hey Arnold!</title>
+    <desc lang="en">Tập 68</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223020000 +0000" stop="20261223020000 +0000">
+    <title lang="en">Nickelodeon 6</title>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223020000 +0000" stop="20261223023010 +0000">
+    <title lang="en">Salute Your Shorts</title>
+    <desc lang="en">Tập 16</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223023010 +0000" stop="20261223030020 +0000">
+    <title lang="en">Hey Dude!</title>
+    <desc lang="en">Tập 41</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223030020 +0000" stop="20261223033000 +0000">
+    <title lang="en">Doug</title>
+    <desc lang="en">Tập 12</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223033000 +0000" stop="20261223040000 +0000">
+    <title lang="en">Rugrats</title>
+    <desc lang="en">Tập 51</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223040000 +0000" stop="20261223040000 +0000">
+    <title lang="en">Snick</title>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223040000 +0000" stop="20261223043109 +0000">
+    <title lang="en">Secret World Of Alex Mack</title>
+    <desc lang="en">Tập 25</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223043109 +0000" stop="20261223045818 +0000">
+    <title lang="en">All That</title>
+    <desc lang="en">Tập 22</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223045818 +0000" stop="20261223053048 +0000">
+    <title lang="en">Kenan &amp; Kel</title>
+    <desc lang="en">Tập 61</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223053048 +0000" stop="20261223060000 +0000">
+    <title lang="en">Are You Afraid Of The Dark</title>
+    <desc lang="en">Tập 57</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223060000 +0000" stop="20261223060000 +0000">
+    <title lang="en">Bullwinkle's Moose-O-Rama</title>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223060000 +0000" stop="20261223063000 +0000">
+    <title lang="en">Rocky and Bullwinkle</title>
+    <desc lang="en">Tập 37</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223063000 +0000" stop="20261223063000 +0000">
+    <title lang="en">Nick at Nite 1</title>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223063000 +0000" stop="20261223070000 +0000">
+    <title lang="en">I Dream Of Jeannie</title>
+    <desc lang="en">Tập 126</desc>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223070000 +0000" stop="20261223070000 +0000">
+    <title lang="en">Nick at Nite 2</title>
+  </programme>
+  <programme channel="snickelodeon-west" start="20261223070000 +0000" stop="20261223073000 +0000">
+    <title lang="en">Get Smart</title>
+    <desc lang="en">Tập 127</desc>
   </programme>
   <channel id="mtv97">
     <display-name lang="en">MTV97</display-name>
   </channel>
-  <programme channel="mtv97" start="20261222050436 +0000" stop="20261222053436 +0000">
+  <programme channel="mtv97" start="20261222131420 +0000" stop="20261222134420 +0000">
     <title lang="en">Đang phát sóng</title>
   </programme>
   <channel id="movies">
     <display-name lang="en">Movies</display-name>
   </channel>
-  <programme channel="movies" start="20261222050436 +0000" stop="20261222053436 +0000">
+  <programme channel="movies" start="20261222131420 +0000" stop="20261222134420 +0000">
     <title lang="en">Đang phát sóng</title>
   </programme>
   <channel id="radio">
     <display-name lang="en">Toonami Aftermath Radio</display-name>
   </channel>
-  <programme channel="radio" start="20261222050436 +0000" stop="20261222053436 +0000">
+  <programme channel="radio" start="20261222131421 +0000" stop="20261222134421 +0000">
     <title lang="en">Đang phát sóng</title>
   </programme>
   <channel id="live-code">
     <display-name lang="en">Live Code</display-name>
   </channel>
-  <programme channel="live-code" start="20261222050436 +0000" stop="20261222053436 +0000">
+  <programme channel="live-code" start="20261222131422 +0000" stop="20261222134422 +0000">
     <title lang="en">Đang phát sóng</title>
   </programme>
 </tv>
